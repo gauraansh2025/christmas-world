@@ -4,8 +4,8 @@ A 3D open-world winter game built from scratch with **Three.js (WebGL2)**, **Typ
 
 ## Download & Play
 
-- **Fastest (No Install):** Download **`christmas-world.html`** from the [Releases](https://github.com/gauraansh2025/christmas-world/releases/latest) page and open it directly in Chrome, Edge, or Firefox.
-- **Built Archive:** Download **`christmas-world-playable.zip`** from Releases, extract, and serve locally (`python3 -m http.server 8000`).
+- **Fastest (No Install):** Open [`christmas-world.html`](https://github.com/gauraansh2025/christmas-world/blob/main/christmas-world.html), click the **Download raw file** button, and open it directly in Chrome, Edge, or Firefox.
+- **Built Archive:** Open [`christmas-world-playable.zip`](https://github.com/gauraansh2025/christmas-world/blob/main/christmas-world-playable.zip), download, extract, and serve locally (`python3 -m http.server 8000`).
 - **Source Code:** Click **Code → Download ZIP** (or clone this repo), then run:
   ```bash
   npm install
